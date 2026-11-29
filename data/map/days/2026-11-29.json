@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-29",
+  "events": [
+    {
+      "chain": "juno",
+      "direction": "buy",
+      "height": 44225680,
+      "id": "juno:5E7FC4CA727FE9B9007A8797AF689F71A701BAE4581EDF53C4478B317B7A4B05:wynd:14",
+      "market": "wynd",
+      "neta_raw": 81955,
+      "timestamp": "2026-11-29T08:22:03Z",
+      "txhash": "5E7FC4CA727FE9B9007A8797AF689F71A701BAE4581EDF53C4478B317B7A4B05",
+      "type": "swap",
+      "wallet": "juno1a5c9v9d2kj4dru20n3p4jywpj2ls3ujddy558u",
+      "wallet_id": "ed305615aab4aad1f14f9c435911c192bf08f24d"
+    }
+  ]
+}
