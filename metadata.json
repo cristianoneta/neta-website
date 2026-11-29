@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-11-29T08:42:54.672613Z",
+  "generated_at": "2026-11-29T17:46:29.184245Z",
   "validation": {
     "passed": true,
     "cw20_balance_sum_equals_supply": true,
@@ -23,7 +23,7 @@
   "dao_claimable_wallets": 287,
   "dao_claimable_neta": 702.382593,
   "lp_wallets": 4006,
-  "lp_neta": 1280.484003,
+  "lp_neta": 1280.401967,
   "economic_master_entries": 13791,
   "cross_chain_matches": 1975,
   "wallet_attributed_neta": 31886.39,
@@ -54,20 +54,20 @@
   "gini": 0.884004,
   "concentration_neta": {
     "top_1": 1612.135373,
-    "top_5": 5381.416028,
-    "top_10": 7025.617824,
-    "top_25": 9844.647456,
-    "top_50": 11989.939548,
-    "top_100": 14411.273087,
-    "top_1_percent": 15462.302714,
+    "top_5": 5381.416027,
+    "top_10": 7025.617823,
+    "top_25": 9844.632068,
+    "top_50": 11989.923371,
+    "top_100": 14411.247162,
+    "top_1_percent": 15462.276589,
     "top_1_percent_wallets": 138
   },
   "osmosis": {
-    "height": 76444249,
+    "height": 76479413,
     "rpc": "https://rpc.osmosis.zone",
     "method": "single bank primary-state scan for NETA + Pool 631 shares",
     "pool_631": {
-      "height": 76444249,
+      "height": 76479413,
       "rpc": "https://rpc.osmosis.zone",
       "pool_neta_raw": 783847053,
       "lp_supply_raw": 218194199598658472102869,
@@ -81,10 +81,10 @@
     }
   },
   "juno": {
-    "height": 44225461,
+    "height": 44237641,
     "method": "height-pinned CosmWasm AllContractState / cw-storage-plus balance namespace",
     "wynd": {
-      "pool_neta_raw": 496636950,
+      "pool_neta_raw": 496554914,
       "lp_supply_raw": 8957224003,
       "attributable_lp_supply_raw": 8957223003,
       "economic_wallets": 3344,
@@ -95,8 +95,8 @@
     }
   },
   "dao": {
-    "height": 44225461,
-    "block_time": "2026-11-29T08:12:16.420441+00:00",
+    "height": 44237641,
+    "block_time": "2026-11-29T17:12:55.341451+00:00",
     "endpoint": "https://juno-api.polkachu.com",
     "claim_records": 300,
     "active_stakes_source": "cosmoot",

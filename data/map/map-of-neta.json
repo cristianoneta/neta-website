@@ -38,105 +38,36 @@
       }
     ],
     "juno_to_osmosis_neta": 0.0,
-    "net_to_osmosis_neta": -33.303632,
-    "osmosis_to_juno_neta": 33.303632,
-    "routes": [
-      {
-        "from_chain": "osmosis",
-        "neta": 33.303632,
-        "to_chain": "juno",
-        "transfers": 1
-      }
-    ],
-    "top_transfers": [
-      {
-        "from_chain": "osmosis",
-        "neta": 33.303632,
-        "timestamp": "2026-11-28T13:07:15Z",
-        "to_chain": "juno",
-        "txhash": "F413646DBF335274A0561BDD94AFCC06E2687F9B7021B9739309CA57AA38EB9A",
-        "wallet": "osmo1z24llw8lyafczgpza7qzdpmx273c4zxwjgl6qpu8ly34g3g9jd2q6vnd3t",
-        "wallet_chain": "osmosis"
-      }
-    ],
-    "transfers": 1,
-    "volume_neta": 33.303632
+    "net_to_osmosis_neta": 0.0,
+    "osmosis_to_juno_neta": 0.0,
+    "routes": [],
+    "top_transfers": [],
+    "transfers": 0,
+    "volume_neta": 0.0
   },
-  "generated_at": "2026-11-29T08:42:56.363378Z",
+  "generated_at": "2026-11-29T17:46:31.389502Z",
   "market": {
     "by_chain": {
-      "juno": 3,
-      "osmosis": 24
+      "juno": 1
     },
     "power_buyers": [
       {
-        "bought_neta": 4.576018,
-        "net_neta": 4.576018,
+        "bought_neta": 0.081955,
+        "net_neta": 0.081955,
         "sold_neta": 0.0,
         "swaps": 1,
         "total_neta": 0.0,
-        "wallet": "juno1n8na8sx06dj90jwedg27cyy6ptqqkeyx8sv5m9"
-      },
-      {
-        "bought_neta": 0.691509,
-        "net_neta": 0.646458,
-        "sold_neta": 0.045051,
-        "swaps": 2,
-        "total_neta": 0.0,
-        "wallet": "osmo1mdj3xdcqwcw6jkveqp4d822fz064g2qzc3vjat"
-      },
-      {
-        "bought_neta": 0.631802,
-        "net_neta": 0.631802,
-        "sold_neta": 0.0,
-        "swaps": 1,
-        "total_neta": 0.0,
-        "wallet": "osmo16yg0jkkf6w5kgxkkz70kfyd8zdy986e8p2gfj2"
+        "wallet": "juno1a5c9v9d2kj4dru20n3p4jywpj2ls3ujddy558u"
       }
     ],
-    "swaps": 27,
-    "top_sellers": [
-      {
-        "bought_neta": 0.0,
-        "net_neta": -53.892,
-        "sold_neta": 53.892,
-        "swaps": 1,
-        "total_neta": 55.21547,
-        "wallet": "osmo1v97hjhqgstrz3rfraa2n8k2f5tk98g3pjl8n9s"
-      },
-      {
-        "bought_neta": 0.207717,
-        "net_neta": -0.552146,
-        "sold_neta": 0.759863,
-        "swaps": 10,
-        "total_neta": 0.0,
-        "wallet": "osmo10z5dgmur6en4mzk5ku80cs07rwsqzlutdzzsgn"
-      },
-      {
-        "bought_neta": 0.0,
-        "net_neta": -0.267726,
-        "sold_neta": 0.267726,
-        "swaps": 1,
-        "total_neta": 0.0,
-        "wallet": "osmo16nd8tzw3q8tmacxw5pcyf8vu0lu9nv25ap0c70"
-      }
-    ]
+    "swaps": 1,
+    "top_sellers": []
   },
   "periods": {
     "24h": {
       "available": true,
       "coverage_percent": 100,
-      "top_ibc_transfers": [
-        {
-          "from_chain": "osmosis",
-          "neta": 33.303632,
-          "timestamp": "2026-11-28T13:07:15Z",
-          "to_chain": "juno",
-          "txhash": "F413646DBF335274A0561BDD94AFCC06E2687F9B7021B9739309CA57AA38EB9A",
-          "wallet": "osmo1z24llw8lyafczgpza7qzdpmx273c4zxwjgl6qpu8ly34g3g9jd2q6vnd3t",
-          "wallet_chain": "osmosis"
-        }
-      ]
+      "top_ibc_transfers": []
     },
     "30d": {
       "available": true,
@@ -186,15 +117,6 @@
         },
         {
           "from_chain": "osmosis",
-          "neta": 12.097643,
-          "timestamp": "2026-11-22T17:12:25Z",
-          "to_chain": "juno",
-          "txhash": "64FEAC5C25C561CFE4684F1C662D628B4E4C66356E6F5F74832F2CC51F8B06C5",
-          "wallet": "osmo1z24llw8lyafczgpza7qzdpmx273c4zxwjgl6qpu8ly34g3g9jd2q6vnd3t",
-          "wallet_chain": "osmosis"
-        },
-        {
-          "from_chain": "osmosis",
           "neta": 11.838897,
           "timestamp": "2026-11-24T14:09:53Z",
           "to_chain": "juno",
@@ -206,7 +128,7 @@
     },
     "90d": {
       "available": false,
-      "coverage_percent": 86.23,
+      "coverage_percent": 86.65,
       "top_ibc_transfers": [
         {
           "from_chain": "juno",
