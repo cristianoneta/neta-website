@@ -1,7 +1,7 @@
 WYND recovery stats parser tests passed
 {
   "status": "COLLECTING",
-  "last_height": 44275731,
+  "last_height": 44324099,
   "new_tagged_events": 0,
   "total_events": 6
 }
