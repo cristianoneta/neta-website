@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-02T08:54:51.237427Z",
+  "generated_at": "2026-12-03T11:25:52.109665Z",
   "validation": {
     "passed": true,
     "cw20_balance_sum_equals_supply": true,
@@ -14,7 +14,7 @@
   },
   "total_supply_neta": 31886.6,
   "total_supply_source": "cw20_token_info",
-  "juno_custody_addresses": 12264,
+  "juno_custody_addresses": 12263,
   "osmosis_primary_state_addresses": 3504,
   "dao_active_stakers": 2082,
   "dao_active_staking_neta": 4064.135927,
@@ -23,21 +23,21 @@
   "dao_claimable_wallets": 287,
   "dao_claimable_neta": 702.382593,
   "lp_wallets": 4006,
-  "lp_neta": 1292.217876,
-  "economic_master_entries": 13793,
+  "lp_neta": 1296.139548,
+  "economic_master_entries": 13792,
   "cross_chain_matches": 1975,
   "wallet_attributed_neta": 31886.39,
   "dao_residual_neta": 0.21,
   "bridge_unattributed_neta": 0.0,
   "unattributed_total_neta": 0.21,
-  "excluded_bridge_escrow_neta": 10652.045857,
+  "excluded_bridge_escrow_neta": 10646.294605,
   "bridge": {
     "contract": "juno1v4887y83d6g28puzvt8cl0f3cdhd3y6y9mpysnsp3k8krdm7l6jqgm0rkn",
     "query_endpoint": "https://juno-api.polkachu.com",
     "osmosis_channel": "channel-47",
     "osmosis_counterparty_channel": "channel-169",
     "channel_liabilities_neta": {
-      "channel-47": 10652.045857
+      "channel-47": 10646.294605
     },
     "unattributed_non_osmosis_neta": 0.0,
     "in_transit_neta": 0.0,
@@ -51,40 +51,40 @@
       ]
     }
   },
-  "gini": 0.883883,
+  "gini": 0.883837,
   "concentration_neta": {
     "top_1": 1612.135373,
-    "top_5": 5381.352433,
-    "top_10": 7020.281717,
-    "top_25": 9832.003488,
-    "top_50": 11979.379929,
-    "top_100": 14402.254693,
-    "top_1_percent": 15453.265499,
+    "top_5": 5381.316848,
+    "top_10": 7020.238607,
+    "top_25": 9827.825828,
+    "top_50": 11976.265696,
+    "top_100": 14399.688677,
+    "top_1_percent": 15450.682507,
     "top_1_percent_wallets": 138
   },
   "osmosis": {
-    "height": 76725891,
+    "height": 76835212,
     "rpc": "https://rpc.osmosis.zone",
     "method": "single bank primary-state scan for NETA + Pool 631 shares",
     "pool_631": {
-      "height": 76725891,
+      "height": 76835212,
       "rpc": "https://rpc.osmosis.zone",
-      "pool_neta_raw": 782609130,
+      "pool_neta_raw": 781916723,
       "lp_supply_raw": 218194199598658472102869,
-      "direct_share_holders": 560,
+      "direct_share_holders": 561,
       "economic_wallets": 1904,
-      "lockup_module_shares_raw": 122621687236173767143142,
-      "lock_owners": 1363,
-      "lock_records": 1374,
+      "lockup_module_shares_raw": 122621277495176738897925,
+      "lock_owners": 1362,
+      "lock_records": 1373,
       "active_lock_records": 1365,
-      "unlocking_lock_records": 9
+      "unlocking_lock_records": 8
     }
   },
   "juno": {
-    "height": 44323762,
+    "height": 44359598,
     "method": "height-pinned CosmWasm AllContractState / cw-storage-plus balance namespace",
     "wynd": {
-      "pool_neta_raw": 509608746,
+      "pool_neta_raw": 514222825,
       "lp_supply_raw": 8957224003,
       "attributable_lp_supply_raw": 8957223003,
       "economic_wallets": 3344,
@@ -95,8 +95,8 @@
     }
   },
   "dao": {
-    "height": 44323762,
-    "block_time": "2026-12-02T08:42:56.405655+00:00",
+    "height": 44359598,
+    "block_time": "2026-12-03T10:43:02.964172+00:00",
     "endpoint": "https://juno-api.polkachu.com",
     "claim_records": 300,
     "active_stakes_source": "cosmoot",
