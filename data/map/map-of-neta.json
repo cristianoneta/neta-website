@@ -38,26 +38,17 @@
       }
     ],
     "juno_to_osmosis_neta": 0.0,
-    "net_to_osmosis_neta": -5.751252,
-    "osmosis_to_juno_neta": 5.751252,
+    "net_to_osmosis_neta": -1.112577,
+    "osmosis_to_juno_neta": 1.112577,
     "routes": [
       {
         "from_chain": "osmosis",
-        "neta": 5.751252,
+        "neta": 1.112577,
         "to_chain": "juno",
-        "transfers": 2
+        "transfers": 1
       }
     ],
     "top_transfers": [
-      {
-        "from_chain": "osmosis",
-        "neta": 4.638675,
-        "timestamp": "2026-12-02T21:28:39Z",
-        "to_chain": "juno",
-        "txhash": "EB9D808357507DD016AB4656440A6BBAF1160ED183F29A5BB98A0A1650A0CD61",
-        "wallet": "osmo1z24llw8lyafczgpza7qzdpmx273c4zxwjgl6qpu8ly34g3g9jd2q6vnd3t",
-        "wallet_chain": "osmosis"
-      },
       {
         "from_chain": "osmosis",
         "neta": 1.112577,
@@ -68,51 +59,27 @@
         "wallet_chain": "osmosis"
       }
     ],
-    "transfers": 2,
-    "volume_neta": 5.751252
+    "transfers": 1,
+    "volume_neta": 1.112577
   },
-  "generated_at": "2026-12-03T11:25:55.040817Z",
+  "generated_at": "2026-12-04T07:53:51.487592Z",
   "market": {
     "by_chain": {
-      "juno": 4,
+      "juno": 1,
       "osmosis": 7
     },
     "power_buyers": [
       {
-        "bought_neta": 5.751252,
+        "bought_neta": 1.112577,
         "net_neta": 1.112577,
-        "sold_neta": 4.638675,
-        "swaps": 3,
+        "sold_neta": 0.0,
+        "swaps": 1,
         "total_neta": 0.0,
         "wallet": "osmo1zzssvjchht00qag3x9987esrwux09tv57l6mcu"
-      },
-      {
-        "bought_neta": 0.580043,
-        "net_neta": 0.580043,
-        "sold_neta": 0.0,
-        "swaps": 1,
-        "total_neta": 0.58168,
-        "wallet": "juno1xlj0alc6vy6kkmla0v7ynz2rafprjerz94zhpj"
-      },
-      {
-        "bought_neta": 0.117394,
-        "net_neta": 0.117394,
-        "sold_neta": 0.0,
-        "swaps": 1,
-        "total_neta": 0.0,
-        "wallet": "juno1a5c9v9d2kj4dru20n3p4jywpj2ls3ujddy558u"
       }
     ],
-    "swaps": 11,
+    "swaps": 8,
     "top_sellers": [
-      {
-        "bought_neta": 0.0,
-        "net_neta": -4.99,
-        "sold_neta": 4.99,
-        "swaps": 1,
-        "total_neta": 260.956654,
-        "wallet": "osmo18av2j9mzvltakcr04ld7s6j8dg2h4q8chtw58e"
-      },
       {
         "bought_neta": 0.0,
         "net_neta": -0.673539,
@@ -122,12 +89,20 @@
         "wallet": "juno1mdces8gjmuv9add2r8j647un6v54n83d42yjdt"
       },
       {
-        "bought_neta": 0.048807,
-        "net_neta": -0.068318,
-        "sold_neta": 0.117125,
+        "bought_neta": 0.0,
+        "net_neta": -0.174729,
+        "sold_neta": 0.174729,
         "swaps": 4,
         "total_neta": 0.0,
         "wallet": "osmo10z5dgmur6en4mzk5ku80cs07rwsqzlutdzzsgn"
+      },
+      {
+        "bought_neta": 0.0,
+        "net_neta": -0.020576,
+        "sold_neta": 0.020576,
+        "swaps": 1,
+        "total_neta": 0.0,
+        "wallet": "osmo1rqt5py4gtk7gvx8kvzuj40t54fud6lxpe8qvws"
       }
     ]
   },
@@ -136,15 +111,6 @@
       "available": true,
       "coverage_percent": 100,
       "top_ibc_transfers": [
-        {
-          "from_chain": "osmosis",
-          "neta": 4.638675,
-          "timestamp": "2026-12-02T21:28:39Z",
-          "to_chain": "juno",
-          "txhash": "EB9D808357507DD016AB4656440A6BBAF1160ED183F29A5BB98A0A1650A0CD61",
-          "wallet": "osmo1z24llw8lyafczgpza7qzdpmx273c4zxwjgl6qpu8ly34g3g9jd2q6vnd3t",
-          "wallet_chain": "osmosis"
-        },
         {
           "from_chain": "osmosis",
           "neta": 1.112577,
@@ -224,7 +190,7 @@
     },
     "90d": {
       "available": false,
-      "coverage_percent": 90.8,
+      "coverage_percent": 91.75,
       "top_ibc_transfers": [
         {
           "from_chain": "juno",
