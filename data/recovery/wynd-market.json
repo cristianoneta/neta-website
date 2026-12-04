@@ -1,30 +1,30 @@
 {
-  "block_hash": "76B2C96A4E7CF29A5D8823299ABB02C774C478990F42E020FCC731490F46B55B",
+  "block_hash": "86CECD28B2BC702871567710C50D515F4AF5D0C2E4935C17FFB16DB68A45CCB9",
   "chain_id": "juno-1",
-  "height": 44388557,
+  "height": 44400881,
   "pools": {
     "juno16r20f55kp59l0v5ne6hzell3qu27jhuzrqmu59w2nxzcsnj90y0sh2m6p5": {
       "assets": [
         {
           "decimals": 6,
-          "display": "1165086.219766",
+          "display": "1148503.498008",
           "key": "cw20:juno1mkw83sv6c7sjdvsaplrzc8yaes9l42p4mhy0ssuxjnyzl87c9eps7ce3m9",
-          "raw": "1165086219766",
+          "raw": "1148503498008",
           "symbol": "WYND",
           "usd_price": null
         },
         {
           "decimals": 6,
-          "display": "274.958088",
+          "display": "278.936652",
           "key": "native:ibc/C4CFF46FD6DE35CA4CF4CE031E643C8FDC9BA4B99AE598E9B0ED98FE3A2319F9",
-          "raw": "274958088",
+          "raw": "278936652",
           "symbol": "ATOM",
-          "usd_price": "1.1"
+          "usd_price": "1.062"
         }
       ],
       "name": "WYND / ATOM",
       "pair": "juno16r20f55kp59l0v5ne6hzell3qu27jhuzrqmu59w2nxzcsnj90y0sh2m6p5",
-      "pool_value_usd": "604.907794",
+      "pool_value_usd": "592.461449",
       "total_share_raw": "16230598229",
       "valuation_method": "two_times_single_external_price_anchor"
     },
@@ -32,24 +32,24 @@
       "assets": [
         {
           "decimals": 6,
-          "display": "1500082.083262",
+          "display": "1484269.701685",
           "key": "native:ujuno",
-          "raw": "1500082083262",
+          "raw": "1484269701685",
           "symbol": "JUNO",
-          "usd_price": "0.00499077"
+          "usd_price": "0.00475955"
         },
         {
           "decimals": 6,
-          "display": "6483.212221",
+          "display": "6552.432726",
           "key": "native:ibc/C4CFF46FD6DE35CA4CF4CE031E643C8FDC9BA4B99AE598E9B0ED98FE3A2319F9",
-          "raw": "6483212221",
+          "raw": "6552432726",
           "symbol": "ATOM",
-          "usd_price": "1.1"
+          "usd_price": "1.062"
         }
       ],
       "name": "ujuno / ATOM",
       "pair": "juno17uv02azt545ag23xq7whw6z3r3chw7jwztnr9lypugy62drq3caqeyd2r3",
-      "pool_value_usd": "14618.098102",
+      "pool_value_usd": "14023.139414",
       "total_share_raw": "89761104045",
       "valuation_method": "sum_of_both_external_price_anchors"
     },
@@ -57,24 +57,24 @@
       "assets": [
         {
           "decimals": 6,
-          "display": "4844854.195547",
+          "display": "4891807.497834",
           "key": "cw20:juno1mkw83sv6c7sjdvsaplrzc8yaes9l42p4mhy0ssuxjnyzl87c9eps7ce3m9",
-          "raw": "4844854195547",
+          "raw": "4891807497834",
           "symbol": "WYND",
           "usd_price": null
         },
         {
           "decimals": 6,
-          "display": "1335.504766",
+          "display": "1322.711664",
           "key": "native:ibc/EAC38D55372F38F1AFD68DF7FE9EF762DCF69F26520643CF3F9D292A738D8034",
-          "raw": "1335504766",
+          "raw": "1322711664",
           "symbol": "USDC",
-          "usd_price": "0.999158"
+          "usd_price": "0.999351"
         }
       ],
       "name": "WYND / USDC",
       "pair": "juno18zk9xqj9xjm0ry39jjam8qsysj7qh49xwt4qdfp9lgtrk08sd58s2n54ve",
-      "pool_value_usd": "2668.760542",
+      "pool_value_usd": "2643.706448",
       "total_share_raw": "74958722515",
       "valuation_method": "two_times_single_external_price_anchor"
     },
@@ -82,24 +82,24 @@
       "assets": [
         {
           "decimals": 6,
-          "display": "1158412.596661",
+          "display": "1154075.833029",
           "key": "cw20:juno1mkw83sv6c7sjdvsaplrzc8yaes9l42p4mhy0ssuxjnyzl87c9eps7ce3m9",
-          "raw": "1158412596661",
+          "raw": "1154075833029",
           "symbol": "WYND",
           "usd_price": null
         },
         {
           "decimals": 6,
-          "display": "63268.729945",
+          "display": "63508.022973",
           "key": "native:ujuno",
-          "raw": "63268729945",
+          "raw": "63508022973",
           "symbol": "JUNO",
-          "usd_price": "0.00499077"
+          "usd_price": "0.00475955"
         }
       ],
       "name": "WYND / ujuno",
       "pair": "juno1a7lmc8e04hcs4y2275cultvg83u636ult4pmnwktr6l9nhrh2e8qzxfdwf",
-      "pool_value_usd": "631.519359",
+      "pool_value_usd": "604.539221",
       "total_share_raw": "250846698920",
       "valuation_method": "two_times_single_external_price_anchor"
     },
@@ -107,24 +107,24 @@
       "assets": [
         {
           "decimals": 6,
-          "display": "860126.870178",
+          "display": "881237.663278",
           "key": "native:ujuno",
-          "raw": "860126870178",
+          "raw": "881237663278",
           "symbol": "JUNO",
-          "usd_price": "0.00499077"
+          "usd_price": "0.00475955"
         },
         {
           "decimals": 6,
-          "display": "4382.694716",
+          "display": "4278.100621",
           "key": "native:ibc/EAC38D55372F38F1AFD68DF7FE9EF762DCF69F26520643CF3F9D292A738D8034",
-          "raw": "4382694716",
+          "raw": "4278100621",
           "symbol": "USDC",
-          "usd_price": "0.999158"
+          "usd_price": "0.999351"
         }
       ],
       "name": "ujuno / USDC",
       "pair": "juno1gqy6rzary8vwnslmdavqre6jdhakcd4n2z4r803ajjmdq08r66hq7zcwrj",
-      "pool_value_usd": "8671.699867",
+      "pool_value_usd": "8469.618854",
       "total_share_raw": "52456324065",
       "valuation_method": "sum_of_both_external_price_anchors"
     },
@@ -132,24 +132,24 @@
       "assets": [
         {
           "decimals": 6,
-          "display": "177202.636651",
+          "display": "175293.637694",
           "key": "native:ujuno",
-          "raw": "177202636651",
+          "raw": "175293637694",
           "symbol": "JUNO",
-          "usd_price": "0.00499077"
+          "usd_price": "0.00475955"
         },
         {
           "decimals": 6,
-          "display": "514.222825",
+          "display": "519.836532",
           "key": "cw20:juno168ctmpyppk90d34p3jjy658zf5a5l3w8wk35wht6ccqj4mr0yv8s4j5awr",
-          "raw": "514222825",
+          "raw": "519836532",
           "symbol": "NETA",
           "usd_price": null
         }
       ],
       "name": "ujuno / NETA",
       "pair": "juno1h6x5jlvn6jhpnu63ufe4sgv4utyk8hsfl5rqnrpg2cvp6ccuq4lqwqnzra",
-      "pool_value_usd": "1768.755206",
+      "pool_value_usd": "1668.637667",
       "total_share_raw": "8957224003",
       "valuation_method": "two_times_single_external_price_anchor"
     },
@@ -157,24 +157,24 @@
       "assets": [
         {
           "decimals": 6,
-          "display": "1029420.744768",
+          "display": "1003334.161617",
           "key": "cw20:juno1mkw83sv6c7sjdvsaplrzc8yaes9l42p4mhy0ssuxjnyzl87c9eps7ce3m9",
-          "raw": "1029420744768",
+          "raw": "1003334161617",
           "symbol": "WYND",
           "usd_price": null
         },
         {
           "decimals": 6,
-          "display": "10235.440569",
+          "display": "10502.114858",
           "key": "native:ibc/ED07A3391A112B175915CD8FAF43A2DA8E4790EDE12566649D0C2F97716B8518",
-          "raw": "10235440569",
+          "raw": "10502114858",
           "symbol": "OSMO",
-          "usd_price": "0.02565982"
+          "usd_price": "0.02435585"
         }
       ],
       "name": "WYND / OSMO",
       "pair": "juno1s00g9axpxgmwcrlc6xqcxzcjmaqpxhftkx62xfh64xends8ls5dqyyjnnl",
-      "pool_value_usd": "525.279125",
+      "pool_value_usd": "511.575868",
       "total_share_raw": "95380460556",
       "valuation_method": "two_times_single_external_price_anchor"
     },
@@ -182,33 +182,33 @@
       "assets": [
         {
           "decimals": 6,
-          "display": "268617.576099",
+          "display": "262461.003814",
           "key": "native:ujuno",
-          "raw": "268617576099",
+          "raw": "262461003814",
           "symbol": "JUNO",
-          "usd_price": "0.00499077"
+          "usd_price": "0.00475955"
         },
         {
           "decimals": 6,
-          "display": "48999.551557",
+          "display": "50152.810764",
           "key": "native:ibc/ED07A3391A112B175915CD8FAF43A2DA8E4790EDE12566649D0C2F97716B8518",
-          "raw": "48999551557",
+          "raw": "50152810764",
           "symbol": "OSMO",
-          "usd_price": "0.02565982"
+          "usd_price": "0.02435585"
         }
       ],
       "name": "ujuno / OSMO",
       "pair": "juno1u2pl8ql778655wakqmnhpln65q9pughd6jnrp93xwf4zakqjdh6qx3y9yt",
-      "pool_value_usd": "2597.928213",
+      "pool_value_usd": "2470.710607",
       "total_share_raw": "104783420853",
       "valuation_method": "sum_of_both_external_price_anchors"
     }
   },
   "price_source": "CoinGecko",
-  "price_timestamp": "2026-12-04T07:45:57.114736Z",
+  "price_timestamp": "2026-12-04T16:45:16.620773Z",
   "reserve_source": "cosmoot",
   "schema_version": 1,
   "status": "LIVE_DAILY",
   "update_policy": "Refresh at least once per UTC day. Historical recovery events keep their recorded values.",
-  "updated_at": "2026-12-04T07:45:53.444360676Z"
+  "updated_at": "2026-12-04T16:45:12.981205235Z"
 }
