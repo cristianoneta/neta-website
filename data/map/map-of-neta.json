@@ -45,29 +45,30 @@
     "transfers": 0,
     "volume_neta": 0.0
   },
-  "generated_at": "2026-12-05T23:15:21.459488Z",
+  "generated_at": "2026-12-06T07:22:27.837405Z",
   "market": {
     "by_chain": {
-      "osmosis": 7
+      "osmosis": 9
     },
-    "power_buyers": [],
-    "swaps": 7,
-    "top_sellers": [
+    "power_buyers": [
       {
-        "bought_neta": 0.065877,
-        "net_neta": -0.014645,
-        "sold_neta": 0.080522,
-        "swaps": 2,
-        "total_neta": 0.0,
-        "wallet": "osmo18ptc59afxe5q0r6v43pmjqxh3qtg6969ql9y7h"
-      },
-      {
-        "bought_neta": 0.12262,
-        "net_neta": -0.012034,
-        "sold_neta": 0.134654,
-        "swaps": 5,
+        "bought_neta": 0.206835,
+        "net_neta": 0.045248,
+        "sold_neta": 0.161587,
+        "swaps": 8,
         "total_neta": 0.0,
         "wallet": "osmo10z5dgmur6en4mzk5ku80cs07rwsqzlutdzzsgn"
+      }
+    ],
+    "swaps": 9,
+    "top_sellers": [
+      {
+        "bought_neta": 0.0,
+        "net_neta": -0.080522,
+        "sold_neta": 0.080522,
+        "swaps": 1,
+        "total_neta": 0.0,
+        "wallet": "osmo18ptc59afxe5q0r6v43pmjqxh3qtg6969ql9y7h"
       }
     ]
   },
@@ -145,7 +146,7 @@
     },
     "90d": {
       "available": false,
-      "coverage_percent": 93.57,
+      "coverage_percent": 93.95,
       "top_ibc_transfers": [
         {
           "from_chain": "juno",
