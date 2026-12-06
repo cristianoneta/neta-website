@@ -78,6 +78,32 @@
       "type": "swap",
       "wallet": "osmo10z5dgmur6en4mzk5ku80cs07rwsqzlutdzzsgn",
       "wallet_id": "78a8d46f83d6675d8ad4b70efc41fe1ba0017f8b"
+    },
+    {
+      "chain": "juno",
+      "direction": "sell",
+      "height": 44459783,
+      "id": "juno:99AB1C403037B72D9504FFED6F0D5C2741D58A9A9076206AECD100905990F0E7:wynd:86",
+      "market": "wynd",
+      "neta_raw": 95093,
+      "timestamp": "2026-12-06T11:48:56Z",
+      "txhash": "99AB1C403037B72D9504FFED6F0D5C2741D58A9A9076206AECD100905990F0E7",
+      "type": "swap",
+      "wallet": "juno1mdces8gjmuv9add2r8j647un6v54n83d42yjdt",
+      "wallet_id": "db71981d12df185eb5aa19e5aafb93d329599e2d"
+    },
+    {
+      "chain": "osmosis",
+      "direction": "sell",
+      "height": 77145644,
+      "id": "osmosis:183D5EEC98DB9214CD096E6B7C12C8A29F94082D97933D165F702C4674098AF2:pool631:58",
+      "market": "pool-631",
+      "neta_raw": 29340,
+      "timestamp": "2026-12-06T12:17:52Z",
+      "txhash": "183D5EEC98DB9214CD096E6B7C12C8A29F94082D97933D165F702C4674098AF2",
+      "type": "swap",
+      "wallet": "osmo10z5dgmur6en4mzk5ku80cs07rwsqzlutdzzsgn",
+      "wallet_id": "78a8d46f83d6675d8ad4b70efc41fe1ba0017f8b"
     }
   ]
 }
