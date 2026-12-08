@@ -45,22 +45,22 @@
     "transfers": 0,
     "volume_neta": 0.0
   },
-  "generated_at": "2026-12-07T21:49:39.495043Z",
+  "generated_at": "2026-12-08T07:40:13.827758Z",
   "market": {
     "by_chain": {
-      "osmosis": 4
+      "osmosis": 2
     },
     "power_buyers": [
       {
-        "bought_neta": 0.128907,
-        "net_neta": 0.083367,
+        "bought_neta": 0.053047,
+        "net_neta": 0.007507,
         "sold_neta": 0.04554,
-        "swaps": 4,
+        "swaps": 2,
         "total_neta": 0.0,
         "wallet": "osmo10z5dgmur6en4mzk5ku80cs07rwsqzlutdzzsgn"
       }
     ],
-    "swaps": 4,
+    "swaps": 2,
     "top_sellers": []
   },
   "periods": {
@@ -137,7 +137,7 @@
     },
     "90d": {
       "available": false,
-      "coverage_percent": 95.73,
+      "coverage_percent": 96.18,
       "top_ibc_transfers": [
         {
           "from_chain": "juno",
