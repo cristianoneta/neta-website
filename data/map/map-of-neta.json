@@ -45,22 +45,22 @@
     "transfers": 0,
     "volume_neta": 0.0
   },
-  "generated_at": "2026-12-08T07:40:13.827758Z",
+  "generated_at": "2026-12-09T05:38:56.957516Z",
   "market": {
     "by_chain": {
-      "osmosis": 2
+      "osmosis": 1
     },
     "power_buyers": [
       {
-        "bought_neta": 0.053047,
-        "net_neta": 0.007507,
-        "sold_neta": 0.04554,
-        "swaps": 2,
+        "bought_neta": 0.034922,
+        "net_neta": 0.034922,
+        "sold_neta": 0.0,
+        "swaps": 1,
         "total_neta": 0.0,
         "wallet": "osmo10z5dgmur6en4mzk5ku80cs07rwsqzlutdzzsgn"
       }
     ],
-    "swaps": 2,
+    "swaps": 1,
     "top_sellers": []
   },
   "periods": {
@@ -108,15 +108,6 @@
       "top_ibc_transfers": [
         {
           "from_chain": "osmosis",
-          "neta": 15.015532,
-          "timestamp": "2026-12-01T21:32:54Z",
-          "to_chain": "juno",
-          "txhash": "F1F0739C786B6377C577ECB65DA2DFFFD17A6EF76478A383C72091C23131A7EC",
-          "wallet": "osmo1z24llw8lyafczgpza7qzdpmx273c4zxwjgl6qpu8ly34g3g9jd2q6vnd3t",
-          "wallet_chain": "osmosis"
-        },
-        {
-          "from_chain": "osmosis",
           "neta": 4.638675,
           "timestamp": "2026-12-02T21:28:39Z",
           "to_chain": "juno",
@@ -132,12 +123,21 @@
           "txhash": "38391AB9C5907A64CB6AD8337EE6D1494ADB49C9F82287D4446E098FADE14DB5",
           "wallet": "osmo1z24llw8lyafczgpza7qzdpmx273c4zxwjgl6qpu8ly34g3g9jd2q6vnd3t",
           "wallet_chain": "osmosis"
+        },
+        {
+          "from_chain": "osmosis",
+          "neta": 2.481198,
+          "timestamp": "2026-12-04T09:22:40Z",
+          "to_chain": "juno",
+          "txhash": "0DD75FA59367814533AC8005540A9011F4DACD6CB5DCADF2DB2253E2613DD7BA",
+          "wallet": "osmo1z24llw8lyafczgpza7qzdpmx273c4zxwjgl6qpu8ly34g3g9jd2q6vnd3t",
+          "wallet_chain": "osmosis"
         }
       ]
     },
     "90d": {
       "available": false,
-      "coverage_percent": 96.18,
+      "coverage_percent": 97.2,
       "top_ibc_transfers": [
         {
           "from_chain": "juno",
