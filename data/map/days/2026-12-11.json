@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-11",
+  "events": [
+    {
+      "chain": "osmosis",
+      "direction": "sell",
+      "height": 77609480,
+      "id": "osmosis:525FFCD65B4C63A2635F1D4530A6C8EB0DD66D62CC7D793EFE5C00C6A04F6F6F:pool631:55",
+      "market": "pool-631",
+      "neta_raw": 30916,
+      "timestamp": "2026-12-11T01:38:12Z",
+      "txhash": "525FFCD65B4C63A2635F1D4530A6C8EB0DD66D62CC7D793EFE5C00C6A04F6F6F",
+      "type": "swap",
+      "wallet": "osmo10z5dgmur6en4mzk5ku80cs07rwsqzlutdzzsgn",
+      "wallet_id": "78a8d46f83d6675d8ad4b70efc41fe1ba0017f8b"
+    },
+    {
+      "chain": "osmosis",
+      "direction": "sell",
+      "height": 77622309,
+      "id": "osmosis:EDA9FFB50017400FA585501A15F3F818B87DA01765F7455E923EDB6B8AE28CBB:pool631:60",
+      "market": "pool-631",
+      "neta_raw": 48326,
+      "timestamp": "2026-12-11T04:38:52Z",
+      "txhash": "EDA9FFB50017400FA585501A15F3F818B87DA01765F7455E923EDB6B8AE28CBB",
+      "type": "swap",
+      "wallet": "osmo10z5dgmur6en4mzk5ku80cs07rwsqzlutdzzsgn",
+      "wallet_id": "78a8d46f83d6675d8ad4b70efc41fe1ba0017f8b"
+    },
+    {
+      "chain": "osmosis",
+      "direction": "sell",
+      "height": 77664061,
+      "id": "osmosis:96E108282E1DE14589B84874CA613D67AE0D01DBF3B4E2CD2F37F21D384EFABB:pool631:45",
+      "market": "pool-631",
+      "neta_raw": 11448,
+      "timestamp": "2026-12-11T14:22:39Z",
+      "txhash": "96E108282E1DE14589B84874CA613D67AE0D01DBF3B4E2CD2F37F21D384EFABB",
+      "type": "swap",
+      "wallet": "osmo10z5dgmur6en4mzk5ku80cs07rwsqzlutdzzsgn",
+      "wallet_id": "78a8d46f83d6675d8ad4b70efc41fe1ba0017f8b"
+    },
+    {
+      "chain": "osmosis",
+      "direction": "sell",
+      "height": 77682437,
+      "id": "osmosis:70BD92C8F8ED2CCB51EFC0EA8DFE93B636AA0857C310DD1580D815773172A3BA:pool631:45",
+      "market": "pool-631",
+      "neta_raw": 59205,
+      "timestamp": "2026-12-11T20:20:47Z",
+      "txhash": "70BD92C8F8ED2CCB51EFC0EA8DFE93B636AA0857C310DD1580D815773172A3BA",
+      "type": "swap",
+      "wallet": "osmo10z5dgmur6en4mzk5ku80cs07rwsqzlutdzzsgn",
+      "wallet_id": "78a8d46f83d6675d8ad4b70efc41fe1ba0017f8b"
+    },
+    {
+      "chain": "osmosis",
+      "direction": "sell",
+      "height": 77682516,
+      "id": "osmosis:07BD2834F64D68AE7FF8A98C2E06CAD7F456CAE00FFE51B2603B1E31BDBA8836:pool631:58",
+      "market": "pool-631",
+      "neta_raw": 39913,
+      "timestamp": "2026-12-11T20:22:16Z",
+      "txhash": "07BD2834F64D68AE7FF8A98C2E06CAD7F456CAE00FFE51B2603B1E31BDBA8836",
+      "type": "swap",
+      "wallet": "osmo10z5dgmur6en4mzk5ku80cs07rwsqzlutdzzsgn",
+      "wallet_id": "78a8d46f83d6675d8ad4b70efc41fe1ba0017f8b"
+    }
+  ]
+}
