@@ -38,53 +38,26 @@
       }
     ],
     "juno_to_osmosis_neta": 0.0,
-    "net_to_osmosis_neta": -4.361134,
-    "osmosis_to_juno_neta": 4.361134,
-    "routes": [
-      {
-        "from_chain": "osmosis",
-        "neta": 4.361134,
-        "to_chain": "juno",
-        "transfers": 1
-      }
-    ],
-    "top_transfers": [
-      {
-        "from_chain": "osmosis",
-        "neta": 4.361134,
-        "timestamp": "2026-12-10T21:41:50Z",
-        "to_chain": "juno",
-        "txhash": "FC1C90FEBEA13641B3B2B274E3A8CF4CF3A4165DDAECE7218DE44A644C1D1785",
-        "wallet": "osmo1z24llw8lyafczgpza7qzdpmx273c4zxwjgl6qpu8ly34g3g9jd2q6vnd3t",
-        "wallet_chain": "osmosis"
-      }
-    ],
-    "transfers": 1,
-    "volume_neta": 4.361134
+    "net_to_osmosis_neta": 0.0,
+    "osmosis_to_juno_neta": 0.0,
+    "routes": [],
+    "top_transfers": [],
+    "transfers": 0,
+    "volume_neta": 0.0
   },
-  "generated_at": "2026-12-11T20:47:02.915108Z",
+  "generated_at": "2026-12-12T11:03:31.577044Z",
   "market": {
     "by_chain": {
-      "juno": 2,
-      "osmosis": 6
+      "osmosis": 3
     },
-    "power_buyers": [
-      {
-        "bought_neta": 0.549575,
-        "net_neta": 0.549575,
-        "sold_neta": 0.0,
-        "swaps": 1,
-        "total_neta": 0.581709,
-        "wallet": "juno1xlj0alc6vy6kkmla0v7ynz2rafprjerz94zhpj"
-      }
-    ],
-    "swaps": 8,
+    "power_buyers": [],
+    "swaps": 3,
     "top_sellers": [
       {
         "bought_neta": 0.0,
-        "net_neta": -0.189808,
-        "sold_neta": 0.189808,
-        "swaps": 5,
+        "net_neta": -0.110566,
+        "sold_neta": 0.110566,
+        "swaps": 3,
         "total_neta": 0.0,
         "wallet": "osmo10z5dgmur6en4mzk5ku80cs07rwsqzlutdzzsgn"
       }
@@ -94,17 +67,7 @@
     "24h": {
       "available": true,
       "coverage_percent": 100,
-      "top_ibc_transfers": [
-        {
-          "from_chain": "osmosis",
-          "neta": 4.361134,
-          "timestamp": "2026-12-10T21:41:50Z",
-          "to_chain": "juno",
-          "txhash": "FC1C90FEBEA13641B3B2B274E3A8CF4CF3A4165DDAECE7218DE44A644C1D1785",
-          "wallet": "osmo1z24llw8lyafczgpza7qzdpmx273c4zxwjgl6qpu8ly34g3g9jd2q6vnd3t",
-          "wallet_chain": "osmosis"
-        }
-      ]
+      "top_ibc_transfers": []
     },
     "30d": {
       "available": true,
