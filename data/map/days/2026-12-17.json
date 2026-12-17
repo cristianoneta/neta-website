@@ -13,6 +13,58 @@
       "type": "swap",
       "wallet": "osmo1a6aa59tq60v6wxda53wz0akh0znqr6nr6mpqwd",
       "wallet_id": "eebbda1560d3d9a719bda45c27f6d778a601ea63"
+    },
+    {
+      "chain": "osmosis",
+      "direction": "buy",
+      "height": 78238170,
+      "id": "osmosis:10ECADFD61FD44B3C2C3EA8CE6EE332C84BF0893AD03AA194F1C795B10819147:pool631:27",
+      "market": "pool-631",
+      "neta_raw": 923,
+      "timestamp": "2026-12-17T03:59:26Z",
+      "txhash": "10ECADFD61FD44B3C2C3EA8CE6EE332C84BF0893AD03AA194F1C795B10819147",
+      "type": "swap",
+      "wallet": "osmo18ptc59afxe5q0r6v43pmjqxh3qtg6969ql9y7h",
+      "wallet_id": "38578a17a93668078f4cac43b900d788168d1745"
+    },
+    {
+      "chain": "osmosis",
+      "direction": "buy",
+      "height": 78238280,
+      "id": "osmosis:24FC10585460415C1A95975FD447717D62AE1BDA040456333154E18D130121DB:pool631:22",
+      "market": "pool-631",
+      "neta_raw": 843,
+      "timestamp": "2026-12-17T04:00:56Z",
+      "txhash": "24FC10585460415C1A95975FD447717D62AE1BDA040456333154E18D130121DB",
+      "type": "swap",
+      "wallet": "osmo10z5dgmur6en4mzk5ku80cs07rwsqzlutdzzsgn",
+      "wallet_id": "78a8d46f83d6675d8ad4b70efc41fe1ba0017f8b"
+    },
+    {
+      "chain": "osmosis",
+      "direction": "sell",
+      "height": 78241986,
+      "id": "osmosis:F6BC3C73AF41099554B7DD25B4876DAC717483DD2AA07DF0FE9C6C25837A6D3A:pool631:47",
+      "market": "pool-631",
+      "neta_raw": 10038,
+      "timestamp": "2026-12-17T04:51:45Z",
+      "txhash": "F6BC3C73AF41099554B7DD25B4876DAC717483DD2AA07DF0FE9C6C25837A6D3A",
+      "type": "swap",
+      "wallet": "osmo18ptc59afxe5q0r6v43pmjqxh3qtg6969ql9y7h",
+      "wallet_id": "38578a17a93668078f4cac43b900d788168d1745"
+    },
+    {
+      "chain": "osmosis",
+      "direction": "buy",
+      "height": 78244740,
+      "id": "osmosis:6A4516841EF1683FBF73832705EF8412D2FDA99E86CA7C0000CE32C44F4DA73F:pool631:22",
+      "market": "pool-631",
+      "neta_raw": 25819,
+      "timestamp": "2026-12-17T05:29:51Z",
+      "txhash": "6A4516841EF1683FBF73832705EF8412D2FDA99E86CA7C0000CE32C44F4DA73F",
+      "type": "swap",
+      "wallet": "osmo10z5dgmur6en4mzk5ku80cs07rwsqzlutdzzsgn",
+      "wallet_id": "78a8d46f83d6675d8ad4b70efc41fe1ba0017f8b"
     }
   ]
 }
