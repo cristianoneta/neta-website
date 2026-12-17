@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-17",
+  "events": [
+    {
+      "chain": "osmosis",
+      "direction": "sell",
+      "height": 78220751,
+      "id": "osmosis:0936FB9EDD9E5FA3863DEF5DDFD8EDF9D380EECBB640F43762AA02D4E207B24A:pool631:20",
+      "market": "pool-631",
+      "neta_raw": 1108267,
+      "timestamp": "2026-12-17T00:01:27Z",
+      "txhash": "0936FB9EDD9E5FA3863DEF5DDFD8EDF9D380EECBB640F43762AA02D4E207B24A",
+      "type": "swap",
+      "wallet": "osmo1a6aa59tq60v6wxda53wz0akh0znqr6nr6mpqwd",
+      "wallet_id": "eebbda1560d3d9a719bda45c27f6d778a601ea63"
+    }
+  ]
+}

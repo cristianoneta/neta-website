@@ -45,13 +45,13 @@
     "transfers": 0,
     "volume_neta": 0.0
   },
-  "generated_at": "2026-12-16T21:43:57.843470Z",
+  "generated_at": "2026-12-17T02:20:12.625870Z",
   "market": {
     "by_chain": {
-      "osmosis": 4
+      "osmosis": 5
     },
     "power_buyers": [],
-    "swaps": 4,
+    "swaps": 5,
     "top_sellers": [
       {
         "bought_neta": 0.0,
@@ -60,6 +60,14 @@
         "swaps": 1,
         "total_neta": 0.0,
         "wallet": "osmo16yuewmcpm84wpzu27g77f0elwzfk4ndcfhnvxh"
+      },
+      {
+        "bought_neta": 0.0,
+        "net_neta": -1.108267,
+        "sold_neta": 1.108267,
+        "swaps": 1,
+        "total_neta": 0.0,
+        "wallet": "osmo1a6aa59tq60v6wxda53wz0akh0znqr6nr6mpqwd"
       },
       {
         "bought_neta": 0.030256,
