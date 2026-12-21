@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-20T23:31:56.012209Z",
+  "generated_at": "2026-12-21T05:29:29.189542Z",
   "validation": {
     "passed": true,
     "cw20_balance_sum_equals_supply": true,
@@ -59,11 +59,11 @@
     "top_1_percent_wallets": 138
   },
   "osmosis": {
-    "height": 78611701,
+    "height": 78634692,
     "rpc": "https://rpc.osmosis.zone",
     "method": "single bank primary-state scan for NETA + Pool 631 shares",
     "pool_631": {
-      "height": 78611701,
+      "height": 78634692,
       "rpc": "https://rpc.osmosis.zone",
       "pool_neta_raw": 808065312,
       "lp_supply_raw": 218194199598658472102869,
@@ -77,7 +77,7 @@
     }
   },
   "juno": {
-    "height": 44901929,
+    "height": 44909264,
     "method": "height-pinned CosmWasm AllContractState / cw-storage-plus balance namespace",
     "wynd": {
       "pool_neta_raw": 604227477,
@@ -91,11 +91,11 @@
     }
   },
   "dao": {
-    "height": 44901929,
-    "block_time": "2026-12-20T23:28:23.968148+00:00",
+    "height": 44909264,
+    "block_time": "2026-12-21T04:43:02.165335+00:00",
     "endpoint": "https://juno-api.polkachu.com",
     "claim_records": 299,
-    "active_stakes_source": "contract-state",
+    "active_stakes_source": "cosmoot",
     "method": "CosmWasm AllContractState; claims classified by release_at at snapshot"
   }
 }
