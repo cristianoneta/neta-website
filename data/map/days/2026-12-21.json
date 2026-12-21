@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-21",
+  "events": [
+    {
+      "chain_resolution": "address_prefix",
+      "chain_verified": true,
+      "channel": null,
+      "from_chain": "osmosis",
+      "height": 44922414,
+      "id": "juno:DB6956737F02F154E1150A0395287DC503F065E2687D88A140AC645FD0E28539:ibc:13",
+      "neta_raw": 6714807,
+      "receiver": "juno1zzssvjchht00qag3x9987esrwux09tv5qk2sfj",
+      "remote_chain": "osmosis",
+      "sender": "osmo1z24llw8lyafczgpza7qzdpmx273c4zxwjgl6qpu8ly34g3g9jd2q6vnd3t",
+      "timestamp": "2026-12-21T14:18:02Z",
+      "to_chain": "juno",
+      "txhash": "DB6956737F02F154E1150A0395287DC503F065E2687D88A140AC645FD0E28539",
+      "type": "ibc"
+    },
+    {
+      "chain": "juno",
+      "direction": "sell",
+      "height": 44922416,
+      "id": "juno:D720D247B0F705A562D3349E374B699E3CBA04D7E6B1D2B92A6576BC89736194:wynd:15",
+      "market": "wynd",
+      "neta_raw": 6714807,
+      "timestamp": "2026-12-21T14:18:07Z",
+      "txhash": "D720D247B0F705A562D3349E374B699E3CBA04D7E6B1D2B92A6576BC89736194",
+      "type": "swap",
+      "wallet": "juno1zzssvjchht00qag3x9987esrwux09tv5qk2sfj",
+      "wallet_id": "10a1064b17badef07511314a7f6603770cf2ad94"
+    }
+  ]
+}
