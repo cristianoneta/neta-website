@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-22T19:16:04.761930Z",
+  "generated_at": "2026-12-23T00:31:15.499972Z",
   "validation": {
     "passed": true,
     "cw20_balance_sum_equals_supply": true,
@@ -23,7 +23,7 @@
   "dao_claimable_wallets": 287,
   "dao_claimable_neta": 702.382593,
   "lp_wallets": 4001,
-  "lp_neta": 1412.442045,
+  "lp_neta": 1412.38293,
   "economic_master_entries": 13787,
   "cross_chain_matches": 1971,
   "wallet_attributed_neta": 31886.39,
@@ -47,25 +47,25 @@
       ]
     }
   },
-  "gini": 0.883104,
+  "gini": 0.883105,
   "concentration_neta": {
     "top_1": 1612.135373,
-    "top_5": 5387.187217,
-    "top_10": 7026.578499,
-    "top_25": 9847.877579,
-    "top_50": 11973.056251,
-    "top_100": 14351.814862,
-    "top_1_percent": 15389.294831,
+    "top_5": 5387.183916,
+    "top_10": 7026.574555,
+    "top_25": 9847.873635,
+    "top_50": 11973.052307,
+    "top_100": 14351.808511,
+    "top_1_percent": 15389.287747,
     "top_1_percent_wallets": 138
   },
   "osmosis": {
-    "height": 78781650,
+    "height": 78802625,
     "rpc": "https://rpc.osmosis.zone",
     "method": "single bank primary-state scan for NETA + Pool 631 shares",
     "pool_631": {
-      "height": 78781650,
+      "height": 78802625,
       "rpc": "https://rpc.osmosis.zone",
-      "pool_neta_raw": 825115496,
+      "pool_neta_raw": 825056381,
       "lp_supply_raw": 218194199598658472102869,
       "direct_share_holders": 560,
       "economic_wallets": 1899,
@@ -77,7 +77,7 @@
     }
   },
   "juno": {
-    "height": 44962742,
+    "height": 44970059,
     "method": "height-pinned CosmWasm AllContractState / cw-storage-plus balance namespace",
     "wynd": {
       "pool_neta_raw": 587326549,
@@ -91,8 +91,8 @@
     }
   },
   "dao": {
-    "height": 44962742,
-    "block_time": "2026-12-22T19:12:21.513808+00:00",
+    "height": 44970059,
+    "block_time": "2026-12-23T00:26:58.180171+00:00",
     "endpoint": "https://juno-api.polkachu.com",
     "claim_records": 299,
     "active_stakes_source": "contract-state",
