@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-25T10:20:20.718902Z",
+  "generated_at": "2026-12-25T17:43:35.729068Z",
   "validation": {
     "passed": true,
     "cw20_balance_sum_equals_supply": true,
@@ -15,7 +15,7 @@
   "total_supply_neta": 31886.6,
   "total_supply_source": "cw20_token_info",
   "juno_custody_addresses": 12265,
-  "osmosis_primary_state_addresses": 3493,
+  "osmosis_primary_state_addresses": 3492,
   "dao_active_stakers": 2082,
   "dao_active_staking_neta": 4064.135927,
   "dao_unstaking_wallets": 8,
@@ -23,8 +23,8 @@
   "dao_claimable_wallets": 287,
   "dao_claimable_neta": 702.382593,
   "lp_wallets": 4001,
-  "lp_neta": 1410.747731,
-  "economic_master_entries": 13787,
+  "lp_neta": 1410.6649,
+  "economic_master_entries": 13786,
   "cross_chain_matches": 1971,
   "wallet_attributed_neta": 31886.39,
   "dao_residual_neta": 0.21,
@@ -47,25 +47,25 @@
       ]
     }
   },
-  "gini": 0.883102,
+  "gini": 0.883092,
   "concentration_neta": {
     "top_1": 1612.135373,
-    "top_5": 5387.092591,
-    "top_10": 7026.465457,
-    "top_25": 9847.764537,
-    "top_50": 11972.943209,
-    "top_100": 14351.63281,
-    "top_1_percent": 15389.091794,
+    "top_5": 5387.087965,
+    "top_10": 7026.459931,
+    "top_25": 9847.759011,
+    "top_50": 11972.937683,
+    "top_100": 14351.62391,
+    "top_1_percent": 15389.081868,
     "top_1_percent_wallets": 138
   },
   "osmosis": {
-    "height": 79040283,
+    "height": 79070913,
     "rpc": "https://rpc.osmosis.zone",
     "method": "single bank primary-state scan for NETA + Pool 631 shares",
     "pool_631": {
-      "height": 79040283,
+      "height": 79070913,
       "rpc": "https://rpc.osmosis.zone",
-      "pool_neta_raw": 823421182,
+      "pool_neta_raw": 823338351,
       "lp_supply_raw": 218194199598658472102869,
       "direct_share_holders": 560,
       "economic_wallets": 1899,
@@ -77,7 +77,7 @@
     }
   },
   "juno": {
-    "height": 45050346,
+    "height": 45060615,
     "method": "height-pinned CosmWasm AllContractState / cw-storage-plus balance namespace",
     "wynd": {
       "pool_neta_raw": 587326549,
@@ -91,8 +91,8 @@
     }
   },
   "dao": {
-    "height": 45050346,
-    "block_time": "2026-12-25T10:16:48.652260+00:00",
+    "height": 45060615,
+    "block_time": "2026-12-25T17:39:37.642422+00:00",
     "endpoint": "https://juno-api.polkachu.com",
     "claim_records": 299,
     "active_stakes_source": "contract-state",
