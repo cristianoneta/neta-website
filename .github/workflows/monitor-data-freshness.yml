@@ -25,4 +25,4 @@ jobs:
         shell: bash
         run: |
           set -o pipefail
-          python scripts/check_data_freshness.py --root . | tee "$GITHUB_STEP_SUMMARY"
+          python scripts/check_published_data.py | tee "$GITHUB_STEP_SUMMARY"

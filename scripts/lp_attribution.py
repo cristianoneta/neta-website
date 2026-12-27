@@ -7,7 +7,7 @@ Pool 631 PeriodLock metadata so old bonded positions can be distinguished from
 positions already unlocking.
 """
 from __future__ import annotations
-import base64, json, re
+import base64, json, re, time
 from collections import Counter
 from datetime import datetime, timezone
 import requests
@@ -153,9 +153,25 @@ def bank_amount_any(raw,expected_denom):
 
 def subspace_store(store,prefix,height,rpc,timeout=180):
     q={"path":f'"/store/{store}/subspace"',"data":"0x"+prefix.hex(),"height":str(height),"prove":"false"}
-    r=u.S.get(rpc.rstrip('/')+"/abci_query",params=q,timeout=timeout); r.raise_for_status(); d=r.json()["result"]["response"]
-    if int(d.get("code",0) or 0)!=0:raise RuntimeError(f"ABCI {store} code {d.get('code')}: {d.get('log')}")
-    raw=base64.b64decode(d.get("value") or ""); return u.kvpairs(raw) if raw else []
+    # Keep the original bank scan height across gateways, even after a timeout.
+    endpoints=list(dict.fromkeys([rpc,*u.OSMO]))
+    for attempt in range(4):
+        base=endpoints[attempt % len(endpoints)]
+        try:
+            r=u.S.get(base.rstrip('/')+"/abci_query",params=q,timeout=timeout)
+            r.raise_for_status()
+            d=r.json()["result"]["response"]
+            if int(d.get("code",0) or 0)!=0:
+                raise RuntimeError(f"ABCI {store} code {d.get('code')}: {d.get('log')}")
+            if str(d.get("height"))!=str(height):
+                raise u.PoolSnapshotMismatch(f"ABCI {store} height {d.get('height')} instead of {height}")
+            raw=base64.b64decode(d["value"], validate=True)
+            return u.kvpairs(raw) if raw else []
+        except (requests.RequestException, KeyError, ValueError, u.PoolSnapshotMismatch):
+            if attempt==3:
+                raise
+            u.log(f"Retrying {store} at height {height} after a failed read from {base}")
+            time.sleep(2**attempt)
 
 
 def parse_coin(buf):
