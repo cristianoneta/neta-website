@@ -550,9 +550,34 @@ test("public signing policy allows only the exact Top-8 recovery contract tuples
   });
 });
 
-test("Map of NETA links Osmosis and Juno movers to their explorers", async ({page}) => {
+async function openMapWithMovers(page, buyers, sellers) {
+  const mapData = structuredClone(require("../../data/map/map-of-neta.json"));
+  Object.assign(mapData.market, {
+    power_buyers: buyers, top_sellers: sellers,
+    swaps: buyers.length + sellers.length,
+    by_chain: {juno: buyers.length, osmosis: sellers.length},
+  });
+  await page.route("https://data.cosmoot.com/data/neta-website/current/manifest.json",
+    route => route.fulfill({status: 404, headers: {"access-control-allow-origin": "*"}}));
+  await page.route("**/data/map/map-of-neta.json", route => route.fulfill({json: mapData}));
   await page.goto("/map-of-neta.html", {waitUntil: "domcontentloaded"});
-  const mapData = require("../../data/map/map-of-neta.json");
+  return mapData;
+}
+
+test("Map of NETA shows empty buyer and seller lists on a quiet day", async ({page}) => {
+  await openMapWithMovers(page, [], []);
+  await expect(page.locator("#swaps")).toHaveText("0");
+  for (const id of ["buyers", "sellers"]) {
+    await expect(page.locator(`#${id} .empty-mover`)).toHaveText("No verified activity collected yet.");
+  }
+  await expect(page.locator(".mover-wallet")).toHaveCount(0);
+});
+
+test("Map of NETA links Osmosis and Juno movers to their explorers", async ({page}) => {
+  const mapData = await openMapWithMovers(page,
+    [{wallet: "juno1" + "a".repeat(38), net_neta: 2, total_neta: 1234.56789}],
+    [{wallet: "osmo1" + "b".repeat(38), net_neta: -2, total_neta: 3}],
+  );
   await expect(page.locator("#swaps")).toHaveText(String(mapData.market.swaps));
   await expect(page.locator("#swapBreakdown")).toHaveText(
     `JUNO ${mapData.market.by_chain?.juno ?? 0} · OSMOSIS ${mapData.market.by_chain?.osmosis ?? 0}`,
@@ -596,7 +621,7 @@ test("Map of NETA links Osmosis and Juno movers to their explorers", async ({pag
     await expect(item.locator).toHaveAttribute("target", "_blank");
     await expect(item.locator).toHaveAttribute("rel", "noopener noreferrer");
   }
-  const firstMover = [...mapData.market.power_buyers, ...mapData.market.top_sellers][0];
+  const firstMover = movers[0];
   await expect(page.locator(".mover-wallet-total").first()).toHaveText(
     `Total NETA: ${new Intl.NumberFormat("en-US", {maximumFractionDigits: 6}).format(firstMover.total_neta || 0)}`,
   );
