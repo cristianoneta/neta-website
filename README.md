@@ -84,7 +84,8 @@ no such API step, so verify the Pages run after every important publication.
 
 The hourly read-only monitor fails if ranking or Map data is older than eight
 hours, recovery statistics older than three hours, or market data older than
-30 hours. It checks committed timestamps, not live-wallet behavior.
+30 hours. It checks the observation timestamps in one hash-verified server publication.
+The static fallback publisher still checks its own local exports before committing.
 `metadata.json` is schema v3; `address_index.json` uses compact schema v4.
 Never hand-edit generated exports or reuse the old whole-escrow=Osmosis invariant.
 

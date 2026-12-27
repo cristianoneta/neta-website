@@ -29,9 +29,11 @@ hours, recovery statistics are older than three hours, or the daily recovery
 market snapshot is older than 30 hours. Missing, invalid, timezone-free or
 materially future-dated timestamps also fail closed. The JSON result is written
 to the GitHub Actions job summary so a stale worker is distinguishable from a
-source-format failure. Thresholds deliberately exceed the intended schedules
-to tolerate normal GitHub cron delays without concealing a missed production
-cycle.
+source-format failure. Run `python scripts/check_published_data.py` to check the same server
+generation used by the browser. The checker verifies the manifest and all eight
+files, then applies the publication checks using the local pool registry. Failed
+reads cannot fall back to a dated Git checkout. The fallback publisher and host
+collector still check their own local timestamps before publishing.
 
 ## Economic NETA accounting
 
