@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-28T06:06:26.475622Z",
+  "generated_at": "2026-12-28T16:27:39.057743Z",
   "validation": {
     "passed": true,
     "cw20_balance_sum_equals_supply": true,
@@ -23,7 +23,7 @@
   "dao_claimable_wallets": 287,
   "dao_claimable_neta": 702.382593,
   "lp_wallets": 4001,
-  "lp_neta": 1373.027191,
+  "lp_neta": 1378.896484,
   "economic_master_entries": 13789,
   "cross_chain_matches": 1971,
   "wallet_attributed_neta": 31886.39,
@@ -47,25 +47,25 @@
       ]
     }
   },
-  "gini": 0.883249,
+  "gini": 0.883215,
   "concentration_neta": {
     "top_1": 1612.135373,
-    "top_5": 5386.330088,
-    "top_10": 7025.554587,
-    "top_25": 9842.338936,
-    "top_50": 11962.299475,
-    "top_100": 14341.286545,
-    "top_1_percent": 15386.692694,
+    "top_5": 5386.657884,
+    "top_10": 7025.946176,
+    "top_25": 9842.730525,
+    "top_50": 11962.691064,
+    "top_100": 14338.196274,
+    "top_1_percent": 15381.283365,
     "top_1_percent_wallets": 138
   },
   "osmosis": {
-    "height": 79322319,
+    "height": 79365481,
     "rpc": "https://rpc.osmosis.zone",
     "method": "single bank primary-state scan for NETA + Pool 631 shares",
     "pool_631": {
-      "height": 79322319,
+      "height": 79365481,
       "rpc": "https://rpc.osmosis.zone",
-      "pool_neta_raw": 809770588,
+      "pool_neta_raw": 815639881,
       "lp_supply_raw": 218194199598658472102869,
       "direct_share_holders": 560,
       "economic_wallets": 1899,
@@ -77,7 +77,7 @@
     }
   },
   "juno": {
-    "height": 45144281,
+    "height": 45159060,
     "method": "height-pinned CosmWasm AllContractState / cw-storage-plus balance namespace",
     "wynd": {
       "pool_neta_raw": 563256603,
@@ -91,11 +91,11 @@
     }
   },
   "dao": {
-    "height": 45144281,
-    "block_time": "2026-12-28T05:44:10.849431+00:00",
+    "height": 45159060,
+    "block_time": "2026-12-28T16:23:05.953654+00:00",
     "endpoint": "https://juno-api.polkachu.com",
     "claim_records": 299,
-    "active_stakes_source": "cosmoot",
+    "active_stakes_source": "contract-state",
     "method": "CosmWasm AllContractState; claims classified by release_at at snapshot"
   }
 }
