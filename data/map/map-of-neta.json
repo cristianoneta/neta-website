@@ -45,20 +45,12 @@
     "transfers": 0,
     "volume_neta": 0.0
   },
-  "generated_at": "2026-12-31T17:54:18.649534Z",
+  "generated_at": "2026-12-31T23:30:17.876979Z",
   "market": {
     "by_chain": {
-      "osmosis": 17
+      "osmosis": 18
     },
     "power_buyers": [
-      {
-        "bought_neta": 0.250518,
-        "net_neta": 0.250518,
-        "sold_neta": 0.0,
-        "swaps": 1,
-        "total_neta": 0.0,
-        "wallet": "osmo16yg0jkkf6w5kgxkkz70kfyd8zdy986e8p2gfj2"
-      },
       {
         "bought_neta": 0.234566,
         "net_neta": 0.234566,
@@ -68,39 +60,31 @@
         "wallet": "osmo12vy4tcfud9c4ahuw8gqzf3aejsnyuew565nprm"
       },
       {
-        "bought_neta": 0.22221,
-        "net_neta": 0.22221,
-        "sold_neta": 0.0,
-        "swaps": 1,
+        "bought_neta": 0.550221,
+        "net_neta": 0.197114,
+        "sold_neta": 0.353107,
+        "swaps": 13,
         "total_neta": 0.0,
-        "wallet": "osmo1y73ulnwqx543czlmaql0jrln8jp5ux0sfafumy"
-      }
-    ],
-    "swaps": 17,
-    "top_sellers": [
-      {
-        "bought_neta": 0.0,
-        "net_neta": -3.43007,
-        "sold_neta": 3.43007,
-        "swaps": 1,
-        "total_neta": 0.0,
-        "wallet": "osmo1t00r2z8p7mfqljyc9cchhgvps6sp7lv5j5gmqj"
+        "wallet": "osmo10z5dgmur6en4mzk5ku80cs07rwsqzlutdzzsgn"
       },
       {
         "bought_neta": 0.019781,
-        "net_neta": -0.190092,
-        "sold_neta": 0.209873,
-        "swaps": 2,
+        "net_neta": 0.019781,
+        "sold_neta": 0.0,
+        "swaps": 1,
         "total_neta": 0.0,
         "wallet": "osmo1nnnzha3gg0q40k4qaqkrzqe7r0x6kwfcv8aajt"
-      },
+      }
+    ],
+    "swaps": 18,
+    "top_sellers": [
       {
-        "bought_neta": 0.218979,
-        "net_neta": -0.134128,
-        "sold_neta": 0.353107,
-        "swaps": 9,
-        "total_neta": 0.0,
-        "wallet": "osmo10z5dgmur6en4mzk5ku80cs07rwsqzlutdzzsgn"
+        "bought_neta": 0.0,
+        "net_neta": -6.2874,
+        "sold_neta": 6.2874,
+        "swaps": 3,
+        "total_neta": 1295.335726,
+        "wallet": "osmo1t98gepu6qee7ds8tr6hxk57nrv04p5k5lx6p9u"
       }
     ]
   },
