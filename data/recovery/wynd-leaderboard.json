@@ -1,5 +1,5 @@
 {
-  "market_updated_at": "2026-12-31T17:54:21.633732Z",
+  "market_updated_at": "2027-01-01T06:40:31.593083Z",
   "pools": [
     {
       "attributed_lp_raw": "89760863464",
@@ -62,23 +62,23 @@
           "lp_raw": "9386979509",
           "name": "JUNO / ATOM",
           "pair": "juno17uv02azt545ag23xq7whw6z3r3chw7jwztnr9lypugy62drq3caqeyd2r3",
-          "usd_value": "1235.366605"
+          "usd_value": "1259.753338"
         },
         {
           "lp_raw": "2681733098",
           "name": "JUNO / OSMO",
           "pair": "juno1u2pl8ql778655wakqmnhpln65q9pughd6jnrp93xwf4zakqjdh6qx3y9yt",
-          "usd_value": "53.830692"
+          "usd_value": "54.966081"
         },
         {
           "lp_raw": "2572155571",
           "name": "WYND / JUNO",
           "pair": "juno1a7lmc8e04hcs4y2275cultvg83u636ult4pmnwktr6l9nhrh2e8qzxfdwf",
-          "usd_value": "5.338554"
+          "usd_value": "5.487056"
         }
       ],
       "rank": 1,
-      "total_usd": "1294.54"
+      "total_usd": "1320.21"
     },
     {
       "address": "juno1nwyeyqudzru5l64e83dnmq79q4stqz7fcdhhnp",
@@ -88,29 +88,29 @@
           "lp_raw": "7483713420",
           "name": "JUNO / ATOM",
           "pair": "juno17uv02azt545ag23xq7whw6z3r3chw7jwztnr9lypugy62drq3caqeyd2r3",
-          "usd_value": "984.888657"
+          "usd_value": "1004.330834"
         },
         {
           "lp_raw": "1648240724",
           "name": "JUNO / OSMO",
           "pair": "juno1u2pl8ql778655wakqmnhpln65q9pughd6jnrp93xwf4zakqjdh6qx3y9yt",
-          "usd_value": "33.085298"
+          "usd_value": "33.783128"
         },
         {
           "lp_raw": "109305856",
           "name": "JUNO / NETA",
           "pair": "juno1h6x5jlvn6jhpnu63ufe4sgv4utyk8hsfl5rqnrpg2cvp6ccuq4lqwqnzra",
-          "usd_value": "14.973837"
+          "usd_value": "15.390364"
         },
         {
           "lp_raw": "1579441732",
           "name": "WYND / JUNO",
           "pair": "juno1a7lmc8e04hcs4y2275cultvg83u636ult4pmnwktr6l9nhrh2e8qzxfdwf",
-          "usd_value": "3.278159"
+          "usd_value": "3.369347"
         }
       ],
       "rank": 2,
-      "total_usd": "1036.23"
+      "total_usd": "1056.87"
     },
     {
       "address": "juno1la4t7jee73a4zqg9ccs2acjt462qjs5xqdnw5z",
@@ -120,23 +120,23 @@
           "lp_raw": "37528995375",
           "name": "JUNO / OSMO",
           "pair": "juno1u2pl8ql778655wakqmnhpln65q9pughd6jnrp93xwf4zakqjdh6qx3y9yt",
-          "usd_value": "753.323215"
+          "usd_value": "769.212189"
         },
         {
           "lp_raw": "188586099",
           "name": "JUNO / ATOM",
           "pair": "juno17uv02azt545ag23xq7whw6z3r3chw7jwztnr9lypugy62drq3caqeyd2r3",
-          "usd_value": "24.818736"
+          "usd_value": "25.308670"
         },
         {
           "lp_raw": "839658947",
           "name": "WYND / JUNO",
           "pair": "juno1a7lmc8e04hcs4y2275cultvg83u636ult4pmnwktr6l9nhrh2e8qzxfdwf",
-          "usd_value": "1.742727"
+          "usd_value": "1.791204"
         }
       ],
       "rank": 3,
-      "total_usd": "779.88"
+      "total_usd": "796.31"
     },
     {
       "address": "juno1ztfk3dglwhskqyktms2ts4n8dgq62s4626etzz",
@@ -146,23 +146,23 @@
           "lp_raw": "5002998099",
           "name": "JUNO / USDC",
           "pair": "juno1gqy6rzary8vwnslmdavqre6jdhakcd4n2z4r803ajjmdq08r66hq7zcwrj",
-          "usd_value": "722.355905"
+          "usd_value": "732.299610"
         },
         {
           "lp_raw": "78208012",
           "name": "WYND / JUNO",
           "pair": "juno1a7lmc8e04hcs4y2275cultvg83u636ult4pmnwktr6l9nhrh2e8qzxfdwf",
-          "usd_value": "0.162322"
+          "usd_value": "0.166837"
         },
         {
           "lp_raw": "2797320",
           "name": "JUNO / OSMO",
           "pair": "juno1u2pl8ql778655wakqmnhpln65q9pughd6jnrp93xwf4zakqjdh6qx3y9yt",
-          "usd_value": "0.056151"
+          "usd_value": "0.057335"
         }
       ],
       "rank": 4,
-      "total_usd": "722.57"
+      "total_usd": "732.52"
     },
     {
       "address": "juno1lc9w4wpyq5nq6944n899fr82u6y6pn0gt7hkyz",
@@ -172,11 +172,11 @@
           "lp_raw": "15880853776",
           "name": "WYND / USDC",
           "pair": "juno18zk9xqj9xjm0ry39jjam8qsysj7qh49xwt4qdfp9lgtrk08sd58s2n54ve",
-          "usd_value": "541.628987"
+          "usd_value": "541.680458"
         }
       ],
       "rank": 5,
-      "total_usd": "541.63"
+      "total_usd": "541.68"
     },
     {
       "address": "juno15h3x52ag390rcdh2phda6zwe2scqxaarus7klj",
@@ -186,29 +186,29 @@
           "lp_raw": "3259507397",
           "name": "JUNO / USDC",
           "pair": "juno1gqy6rzary8vwnslmdavqre6jdhakcd4n2z4r803ajjmdq08r66hq7zcwrj",
-          "usd_value": "470.622689"
+          "usd_value": "477.101120"
         },
         {
           "lp_raw": "192271407",
           "name": "JUNO / ATOM",
           "pair": "juno17uv02azt545ag23xq7whw6z3r3chw7jwztnr9lypugy62drq3caqeyd2r3",
-          "usd_value": "25.303739"
+          "usd_value": "25.803247"
         },
         {
           "lp_raw": "41111030",
           "name": "WYND / OSMO",
           "pair": "juno1s00g9axpxgmwcrlc6xqcxzcjmaqpxhftkx62xfh64xends8ls5dqyyjnnl",
-          "usd_value": "0.206045"
+          "usd_value": "0.209028"
         },
         {
           "lp_raw": "64618427",
           "name": "WYND / JUNO",
           "pair": "juno1a7lmc8e04hcs4y2275cultvg83u636ult4pmnwktr6l9nhrh2e8qzxfdwf",
-          "usd_value": "0.134117"
+          "usd_value": "0.137847"
         }
       ],
       "rank": 6,
-      "total_usd": "496.27"
+      "total_usd": "503.25"
     },
     {
       "address": "juno1uk9ajlygunuf77qyumfyp6wtx2tvmwx2cleee4",
@@ -218,67 +218,29 @@
           "lp_raw": "2721164238",
           "name": "JUNO / ATOM",
           "pair": "juno17uv02azt545ag23xq7whw6z3r3chw7jwztnr9lypugy62drq3caqeyd2r3",
-          "usd_value": "358.116839"
+          "usd_value": "365.186238"
         },
         {
           "lp_raw": "8833350",
           "name": "JUNO / NETA",
           "pair": "juno1h6x5jlvn6jhpnu63ufe4sgv4utyk8hsfl5rqnrpg2cvp6ccuq4lqwqnzra",
-          "usd_value": "1.210083"
+          "usd_value": "1.243744"
         },
         {
           "lp_raw": "55313459",
           "name": "JUNO / OSMO",
           "pair": "juno1u2pl8ql778655wakqmnhpln65q9pughd6jnrp93xwf4zakqjdh6qx3y9yt",
-          "usd_value": "1.110313"
+          "usd_value": "1.133731"
         },
         {
           "lp_raw": "66529913",
           "name": "WYND / JUNO",
           "pair": "juno1a7lmc8e04hcs4y2275cultvg83u636ult4pmnwktr6l9nhrh2e8qzxfdwf",
-          "usd_value": "0.138084"
+          "usd_value": "0.141925"
         }
       ],
       "rank": 7,
-      "total_usd": "360.58"
-    },
-    {
-      "address": "juno1tngrk6fdalfzff4k90uzyy88zfprg9vnd6sdsn",
-      "pool_count": 5,
-      "pools": [
-        {
-          "lp_raw": "1590235743",
-          "name": "JUNO / USDC",
-          "pair": "juno1gqy6rzary8vwnslmdavqre6jdhakcd4n2z4r803ajjmdq08r66hq7zcwrj",
-          "usd_value": "229.605560"
-        },
-        {
-          "lp_raw": "709214516",
-          "name": "JUNO / ATOM",
-          "pair": "juno17uv02azt545ag23xq7whw6z3r3chw7jwztnr9lypugy62drq3caqeyd2r3",
-          "usd_value": "93.335660"
-        },
-        {
-          "lp_raw": "17281785",
-          "name": "JUNO / NETA",
-          "pair": "juno1h6x5jlvn6jhpnu63ufe4sgv4utyk8hsfl5rqnrpg2cvp6ccuq4lqwqnzra",
-          "usd_value": "2.367436"
-        },
-        {
-          "lp_raw": "714279848",
-          "name": "WYND / JUNO",
-          "pair": "juno1a7lmc8e04hcs4y2275cultvg83u636ult4pmnwktr6l9nhrh2e8qzxfdwf",
-          "usd_value": "1.482500"
-        },
-        {
-          "lp_raw": "72259977",
-          "name": "JUNO / OSMO",
-          "pair": "juno1u2pl8ql778655wakqmnhpln65q9pughd6jnrp93xwf4zakqjdh6qx3y9yt",
-          "usd_value": "1.450482"
-        }
-      ],
-      "rank": 8,
-      "total_usd": "328.24"
+      "total_usd": "367.71"
     },
     {
       "address": "juno18qw9ydpewh405w4lvmuhlg9gtaep79vy2gmtr2",
@@ -288,23 +250,61 @@
           "lp_raw": "2392404583",
           "name": "JUNO / ATOM",
           "pair": "juno17uv02azt545ag23xq7whw6z3r3chw7jwztnr9lypugy62drq3caqeyd2r3",
-          "usd_value": "314.850664"
+          "usd_value": "321.065968"
         },
         {
           "lp_raw": "69482179",
           "name": "JUNO / NETA",
           "pair": "juno1h6x5jlvn6jhpnu63ufe4sgv4utyk8hsfl5rqnrpg2cvp6ccuq4lqwqnzra",
-          "usd_value": "9.518382"
+          "usd_value": "9.783154"
         },
         {
           "lp_raw": "1727792273",
           "name": "WYND / JUNO",
           "pair": "juno1a7lmc8e04hcs4y2275cultvg83u636ult4pmnwktr6l9nhrh2e8qzxfdwf",
-          "usd_value": "3.586063"
+          "usd_value": "3.685816"
+        }
+      ],
+      "rank": 8,
+      "total_usd": "334.53"
+    },
+    {
+      "address": "juno1tngrk6fdalfzff4k90uzyy88zfprg9vnd6sdsn",
+      "pool_count": 5,
+      "pools": [
+        {
+          "lp_raw": "1590235743",
+          "name": "JUNO / USDC",
+          "pair": "juno1gqy6rzary8vwnslmdavqre6jdhakcd4n2z4r803ajjmdq08r66hq7zcwrj",
+          "usd_value": "232.766232"
+        },
+        {
+          "lp_raw": "709214516",
+          "name": "JUNO / ATOM",
+          "pair": "juno17uv02azt545ag23xq7whw6z3r3chw7jwztnr9lypugy62drq3caqeyd2r3",
+          "usd_value": "95.178151"
+        },
+        {
+          "lp_raw": "17281785",
+          "name": "JUNO / NETA",
+          "pair": "juno1h6x5jlvn6jhpnu63ufe4sgv4utyk8hsfl5rqnrpg2cvp6ccuq4lqwqnzra",
+          "usd_value": "2.433291"
+        },
+        {
+          "lp_raw": "714279848",
+          "name": "WYND / JUNO",
+          "pair": "juno1a7lmc8e04hcs4y2275cultvg83u636ult4pmnwktr6l9nhrh2e8qzxfdwf",
+          "usd_value": "1.523739"
+        },
+        {
+          "lp_raw": "72259977",
+          "name": "JUNO / OSMO",
+          "pair": "juno1u2pl8ql778655wakqmnhpln65q9pughd6jnrp93xwf4zakqjdh6qx3y9yt",
+          "usd_value": "1.481075"
         }
       ],
       "rank": 9,
-      "total_usd": "327.96"
+      "total_usd": "333.38"
     },
     {
       "address": "juno1k96jdzjx4ws36ex75v4m7jap3zwc62jhjjjvgy",
@@ -314,14 +314,14 @@
           "lp_raw": "2176279327",
           "name": "JUNO / USDC",
           "pair": "juno1gqy6rzary8vwnslmdavqre6jdhakcd4n2z4r803ajjmdq08r66hq7zcwrj",
-          "usd_value": "314.221231"
+          "usd_value": "318.546694"
         }
       ],
       "rank": 10,
-      "total_usd": "314.22"
+      "total_usd": "318.55"
     }
   ],
-  "updated_at": "2026-12-31T17:57:35.015187Z",
+  "updated_at": "2027-01-01T06:43:28.304896Z",
   "validation": {
     "juno_addresses_only": true,
     "pool_attribution_not_above_supply": true,
