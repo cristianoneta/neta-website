@@ -1,9 +1,9 @@
 {
   "collection_started_at": "2026-09-12T18:05:26.203149Z",
   "juno_endpoint": "https://juno-api.polkachu.com",
-  "juno_last_height": 45312692,
+  "juno_last_height": 45321725,
   "osmosis_endpoint": "https://osmosis-api.polkachu.com",
-  "osmosis_last_height": 79839381,
+  "osmosis_last_height": 79867540,
   "schema_version": 1,
-  "updated_at": "2027-01-02T11:23:10.810195Z"
+  "updated_at": "2027-01-02T18:18:19.005386Z"
 }
